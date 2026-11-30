@@ -16,7 +16,7 @@ export const profile = {
 export const about = [
   'More than nine years (2017 to 2026) as managing partner in a transport company taught me how a business really works: client relations, team management, invoicing and organisation.',
   'Today I use that experience to build web tools that solve concrete problems: a 3D configurator for custom furniture, a route planner for a transport company and websites for independent professionals.',
-  'I am currently deepening JavaScript, React, Python and SQL, and I am open to remote work.',
+  'I work with JavaScript, TypeScript, React, Node.js, Python and SQL, ship with Docker and GitHub Actions, and I am open to remote work.',
 ]
 
 export const projects = [
@@ -79,7 +79,7 @@ export const projects = [
   },
 ]
 
-export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare']
+export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare', 'TypeScript', 'Node.js', 'REST APIs', 'Docker', 'Linux', 'GitHub Actions', 'Automated testing']
 
 export const education = [
   { school: 'BSc in Computing and IT, The Open University (distance learning)', years: '2023 – 2026' },
