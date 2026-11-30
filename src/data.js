@@ -82,7 +82,7 @@ export const projects = [
 export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare']
 
 export const education = [
-  { school: 'BSc (Honours) in Computing and IT, The Open University (distance learning)', years: '2023 – 2026' },
+  { school: 'BSc in Computing and IT, The Open University (distance learning)', years: '2023 – 2026' },
 { school: 'Albanian School in Switzerland, Albanian language and culture', years: '2010 – 2014' },
 { school: 'Compulsory schooling, Établissement secondaire de Nyon', years: '2004 – 2017' },
 ]
