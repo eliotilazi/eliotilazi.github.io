@@ -7,14 +7,14 @@ export const profile = {
   photo: 'https://avatars.githubusercontent.com/eliotilazi',
   intro:
     'I design and deliver real web projects, from the first idea to the live website. I keep growing my development skills by building them.',
-  languages: ['Albanian', 'French', 'English'],
+  languages: ['Albanian (native)', 'French (native)', 'English (C1)'],
   email: 'ilazieliot@gmail.com',
   github: 'https://github.com/eliotilazi',
   linkedin: 'https://www.linkedin.com/in/eliot-ilazi-8727a8382/',
 }
 
 export const about = [
-  'Nine years as managing partner in a transport company taught me how a business really works: client relations, team management, invoicing and organisation.',
+  'More than nine years (2017 to 2026) as managing partner in a transport company taught me how a business really works: client relations, team management, invoicing and organisation.',
   'Today I use that experience to build web tools that solve concrete problems: a 3D configurator for custom furniture, a route planner for a transport company and websites for independent professionals.',
   'I am currently deepening JavaScript, React, Python and SQL, and I am open to remote work.',
 ]
@@ -82,5 +82,7 @@ export const projects = [
 export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare']
 
 export const education = [
-  { school: 'Compulsory schooling, Établissement secondaire de Nyon', years: '2004 – 2017' },
+  { school: 'BSc (Honours) in Computing and IT, The Open University (distance learning)', years: '2022 – 2025' },
+{ school: 'Albanian School in Switzerland, Albanian language and culture', years: '2010 – 2014' },
+{ school: 'Compulsory schooling, Établissement secondaire de Nyon', years: '2004 – 2017' },
 ]
