@@ -14,7 +14,8 @@ export const profile = {
 }
 
 export const about = [
-  'More than nine years (2017 to 2026) in a family transport company, as managing partner from 2023 to 2026, taught me how a business really works: client relations, team management, invoicing and organisation.',
+  'About ten years (2017 to 2026) in a family transport company, as managing partner from 2023, taught me how a business really works: client relations, a team of about 30 people, invoicing, accounting and organisation. I was the main contact of clients, suppliers and authorities in Albanian, French and English.',
+  'In those years I translated and drafted contracts, business emails and official documents between Albanian, French and English, including customs documents and ATA carnets, which lets me build multilingual websites and applications.',
   'Today I use that experience to build web tools that solve concrete problems: a 3D configurator for custom furniture, a route planner for a transport company and websites for independent professionals.',
   'I work with JavaScript, TypeScript, React, Node.js, Python and SQL, ship with Docker and GitHub Actions, and I am open to remote work.',
 ]
@@ -42,7 +43,7 @@ export const projects = [
     title: 'Van rental website with online booking',
     text: 'A complete 7-page website for a demo van rental company: fleet with filters, prices, FAQ with search, contact form and a 3-step booking. The price updates live with the real rules of the trade: half days, kilometres included, long rental discounts, insurance, opening hours and availability. In French, Albanian and English.',
     tech: ['JavaScript (ES modules)', 'HTML', 'CSS', 'Form validation', 'Automated tests', 'GitHub Pages'],
-    role: 'Business rules based on my nine years in transport, the booking logic and pricing engine, the design, the three translations, tests and deployment.',
+    role: 'Business rules based on my ten years in transport, the booking logic and pricing engine, the design, the three translations, tests and deployment.',
     accent: 'rental',
     demo: 'https://eliotilazi.github.io/van-rental/',
     code: 'https://github.com/eliotilazi/van-rental',
@@ -79,10 +80,10 @@ export const projects = [
   },
 ]
 
-export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare', 'TypeScript', 'Node.js', 'REST APIs', 'Docker', 'Linux', 'GitHub Actions', 'Automated testing']
+export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare', 'TypeScript', 'Node.js', 'REST APIs', 'Docker', 'Linux', 'GitHub Actions', 'Automated testing', 'Excel & Google Sheets']
 
 export const education = [
-  { school: 'BSc in Computing and IT, The Open University (distance learning)', years: '2023 – 2026' },
-{ school: 'Albanian School in Switzerland, Albanian language and culture', years: '2010 – 2014' },
-{ school: 'Compulsory schooling, Établissement secondaire de Nyon', years: '2004 – 2017' },
+  { school: 'BSc in Computing and IT, The Open University (distance learning, completed): Python and Java, databases and SQL, web development, networks, security and software engineering', years: '2023 – 2026' },
+  { school: 'Albanian School in Switzerland, Albanian language and culture, completed with the distinction "très bien"', years: '2010 – 2014' },
+  { school: 'Compulsory schooling, Établissement secondaire de Nyon', years: '2004 – 2017' },
 ]
