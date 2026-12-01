@@ -7,7 +7,7 @@ export const profile = {
   photo: 'https://avatars.githubusercontent.com/eliotilazi',
   intro:
     'I design and deliver real web projects, from the first idea to the live website. I keep growing my development skills by building them.',
-  languages: ['Albanian (native)', 'French (native)', 'English (C1)'],
+  languages: ['Albanian (native)', 'French (native)', 'English (C2)'],
   email: 'ilazieliot@gmail.com',
   github: 'https://github.com/eliotilazi',
   linkedin: 'https://www.linkedin.com/in/eliot-ilazi-8727a8382/',
