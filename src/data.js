@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Eliot Ilazi',
-  role: 'Front-end developer: React, JavaScript and business apps',
+  role: 'Junior web developer and IT: React, JavaScript, Python and web applications',
   location: 'Nyon, Switzerland',
   photo: 'https://avatars.githubusercontent.com/eliotilazi',
   intro:
@@ -14,7 +14,7 @@ export const profile = {
 }
 
 export const about = [
-  'More than nine years (2017 to 2026) in a family transport company, as managing partner since 2023, taught me how a business really works: client relations, team management, invoicing and organisation.',
+  'More than nine years (2017 to 2026) in a family transport company, as managing partner from 2023 to 2026, taught me how a business really works: client relations, team management, invoicing and organisation.',
   'Today I use that experience to build web tools that solve concrete problems: a 3D configurator for custom furniture, a route planner for a transport company and websites for independent professionals.',
   'I work with JavaScript, TypeScript, React, Node.js, Python and SQL, ship with Docker and GitHub Actions, and I am open to remote work.',
 ]
