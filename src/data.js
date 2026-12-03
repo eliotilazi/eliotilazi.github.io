@@ -2,11 +2,11 @@
 
 export const profile = {
   name: 'Eliot Ilazi',
-  role: 'Junior web developer and IT: React, JavaScript, Python and web applications',
+  role: 'Albanian & French translator, web developer (React) and QA tester',
   location: 'Nyon, Switzerland',
   photo: 'https://avatars.githubusercontent.com/eliotilazi',
   intro:
-    'I design and deliver real web projects, from the first idea to the live website. I keep growing my development skills by building them.',
+    'I translate between Albanian, French and English, test websites in those three languages, and design and deliver real web projects, from the first idea to the live website.',
   languages: ['Albanian (native)', 'French (native)', 'English (C2)'],
   email: 'ilazieliot@gmail.com',
   github: 'https://github.com/eliotilazi',
@@ -65,6 +65,13 @@ export const projects = [
     accent: 'wood',
   },
   {
+    title: 'Invoice automation with n8n',
+    text: 'A workflow for small businesses: it reads PDF invoices, pulls out the number, date, supplier, VAT and totals, checks that the amounts add up and adds each invoice to a Google Sheet, flagging anything that needs a look.',
+    tech: ['n8n', 'Google Sheets', 'PDF extraction', 'Automation'],
+    role: 'Workflow design, data extraction and checks, Google Sheets setup and testing on sample invoices.',
+    accent: 'quote',
+  },
+  {
     title: 'Transport route planner',
     text: 'A web application to organise the delivery routes of a transport company: drivers, vehicles and schedules.',
     tech: ['Python', 'PostgreSQL (Neon)', 'Render'],
@@ -80,7 +87,7 @@ export const projects = [
   },
 ]
 
-export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare', 'TypeScript', 'Node.js', 'REST APIs', 'Docker', 'Linux', 'GitHub Actions', 'Automated testing', 'Excel & Google Sheets']
+export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare', 'TypeScript', 'Node.js', 'REST APIs', 'Docker', 'Linux', 'GitHub Actions', 'Automated testing', 'Excel & Google Sheets', 'n8n automation', 'Localization QA', 'Translation AL / FR / EN']
 
 export const education = [
   { school: 'BSc in Computing and IT, The Open University (distance learning, completed): Python and Java, databases and SQL, web development, networks, security and software engineering', years: '2023 – 2026' },
