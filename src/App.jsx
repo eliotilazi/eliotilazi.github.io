@@ -50,7 +50,7 @@ function Hero() {
       <div className="hero-text">
         <p className="hello">👋 Hi, I am</p>
         <h1>{profile.name}</h1>
-        <p className="role">I build <RotatingWord />,<br />from idea to launch.</p>
+        <p className="role">Albanian &amp; French translator | Web developer (React) | QA tester</p>
         <p className="intro">{profile.intro}</p>
         <div className="meta">
           <span>📍 {profile.location}</span>
@@ -260,6 +260,8 @@ export default function App() {
               <a className="contact-item" href={`mailto:${profile.email}`}>✉️ {profile.email}</a>
               <a className="contact-item" href={profile.linkedin} target="_blank" rel="noreferrer">💼 LinkedIn</a>
               <a className="contact-item" href={profile.github} target="_blank" rel="noreferrer">💻 GitHub</a>
+              <a className="contact-item" href="https://www.upwork.com/freelancers/~0173b965ea3ebf8225" target="_blank" rel="noreferrer">🔗 Upwork</a>
+              <a className="contact-item" href="https://www.fiverr.com/eliotilazi" target="_blank" rel="noreferrer">🔗 Fiverr</a>
             </div>
           </div>
         </Section>
