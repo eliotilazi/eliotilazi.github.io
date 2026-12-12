@@ -17,7 +17,7 @@ export const about = [
   'About ten years (2017 to 2026) in a family transport company, as managing partner from 2023, taught me how a business really works: client relations, a team of about 30 people, invoicing, accounting and organisation. I was the main contact of clients, suppliers and authorities in Albanian, French and English.',
   'In those years I translated and drafted contracts, business emails and official documents between Albanian, French and English, including customs documents and ATA carnets, which lets me build multilingual websites and applications.',
   'Today I use that experience to build web tools that solve concrete problems: a 3D configurator for custom furniture, a route planner for a transport company and websites for independent professionals.',
-  'I work with JavaScript, TypeScript, React, Node.js, Python and SQL, ship with Docker and GitHub Actions, and I am open to remote work.',
+  'I work with JavaScript, React, Node.js, Python and SQL, ship with Docker and GitHub Actions, and I am open to remote work.',
 ]
 
 export const projects = [
@@ -87,7 +87,7 @@ export const projects = [
   },
 ]
 
-export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare', 'TypeScript', 'Node.js', 'REST APIs', 'Docker', 'Linux', 'GitHub Actions', 'Automated testing', 'Excel & Google Sheets', 'n8n automation', 'Localization QA', 'Translation AL / FR / EN']
+export const skills = ['HTML5', 'CSS3', 'JavaScript', 'React', 'three.js', 'Python', 'SQL', 'PostgreSQL', 'Git & GitHub', 'Cloudflare', 'Node.js', 'REST APIs', 'Docker', 'Linux', 'GitHub Actions', 'Automated testing', 'Excel & Google Sheets', 'n8n automation', 'Localization QA', 'Translation AL / FR / EN']
 
 export const education = [
   { school: 'Albanian School in Switzerland, Albanian language and culture, completed with the distinction "très bien"', years: '2010 – 2014' },
